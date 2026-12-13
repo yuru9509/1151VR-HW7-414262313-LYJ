@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d6cc50246e422ea466761305dc3cec, type: 3}
+  m_Name: GoldCoin
+  m_EditorClassIdentifier: Assembly-CSharp::CoinData
+  displayName: Gold coin
+  value: 1000
+  color: {r: 1, g: 0.69, b: 0.08, a: 1}
+  size: 0.72
+  prefab: {fileID: 381812864448740929, guid: 18a2a6ea2d4dcae44966c1ba17a7fb30, type: 3}
